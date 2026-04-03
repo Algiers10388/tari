@@ -1,0 +1,22 @@
+[package]
+name        = "algiers-protocol"
+description = "Algiers Protocol — Genesis Law Orchestrator (consensus integration)"
+version.workspace    = true
+edition.workspace    = true
+authors.workspace    = true
+license.workspace    = true
+
+[dependencies]
+algiers-template    = { path = "../algiers-template" }
+algiers-validator   = { path = "../algiers-validator" }
+algiers-slashing    = { path = "../algiers-slashing" }
+tari-template-lib   = { workspace = true }
+tari-crypto         = { workspace = true }
+serde              = { workspace = true }
+serde_json         = { workspace = true }
+thiserror          = { workspace = true }
+log                = { workspace = true }
+
+[[bin]]
+name = "algiers-node"
+path = "src/main.rs"

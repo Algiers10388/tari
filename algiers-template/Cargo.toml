@@ -1,0 +1,18 @@
+[package]
+name        = "algiers-template"
+description = "Law 1 — ZK Ownership Cap (Bulletproofs+) Tari DAN Template"
+version.workspace    = true
+edition.workspace    = true
+authors.workspace    = true
+license.workspace    = true
+
+[dependencies]
+tari-template-lib   = { workspace = true }
+tari-crypto         = { workspace = true }
+bulletproofs-plus   = { workspace = true }
+curve25519-dalek    = { workspace = true }
+merlin             = { workspace = true }
+serde              = { workspace = true }
+thiserror          = { workspace = true }
+log                = { workspace = true }
+zeroize            = { workspace = true }
