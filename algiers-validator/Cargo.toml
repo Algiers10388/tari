@@ -1,0 +1,17 @@
+[package]
+name        = "algiers-validator"
+description = "Law 2 — Validator Node Registration Constraints & Sybil Resistance"
+version.workspace    = true
+edition.workspace    = true
+authors.workspace    = true
+license.workspace    = true
+
+[dependencies]
+tari-template-lib   = { workspace = true }
+tari-common-types   = { workspace = true }
+serde              = { workspace = true }
+thiserror          = { workspace = true }
+log                = { workspace = true }
+sha3               = { workspace = true }
+rand               = { workspace = true }
+rand_core          = { workspace = true }

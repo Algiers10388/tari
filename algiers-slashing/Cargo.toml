@@ -1,0 +1,14 @@
+[package]
+name        = "algiers-slashing"
+description = "Slashing Conditions & Economic Penalties for Algiers Protocol Violators"
+version.workspace    = true
+edition.workspace    = true
+authors.workspace    = true
+license.workspace    = true
+
+[dependencies]
+algiers-validator   = { path = "../algiers-validator" }
+tari-common-types   = { workspace = true }
+serde              = { workspace = true }
+thiserror          = { workspace = true }
+log                = { workspace = true }
